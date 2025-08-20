@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #07e62513;
+}
+
+.container{
+    background-color: #fff;
+    height: 15rem;
+    width: 35rem;
+    border-radius: 1.3rem;
+    padding: 1.4rem;
+    transition: 0.2s;
+}
+.container.active{
+    height: 32rem;
+}
+
+#qr-header{
+    text-align: center;
+}
+
+#qr-header h1{
+    color: #0f0f0f;
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 0.9rem;
+}
+
+#qr-header p {
+    color: #6d6a6a;
+    font-size: 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+#qr-form{
+    margin: 0.8rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#qr-form input,
+#qr-form button{
+  width: 100%;
+  border: none;
+  border-radius: 0.3rem;
+  font-size: 0.9rem;
+}
+
+#qr-form input{
+    height: 2.6rem;
+    padding: 0.5rem;
+    margin-bottom: 0.3rem;
+    box-shadow: 0.2rem 0.2rem 0 0 rgba(0, 0, 0, 0.07);
+    border: solid 0.1rem #dcdcdc;
+}
+#qr-form input:focus{
+    box-shadow: 0.2rem 0.2rem 0 0 rgba(0, 0, 0, 0.2);
+    outline: none;
+    border: solid 0.01rem #6d6a6a;
+}
+
+#qr-form button{
+    height: 2.4rem;
+    background-color: rgba(73, 189, 6, 0.589);
+    outline: none;
+    box-shadow: 0.2rem 0.2rem 0 0 rgba(0, 0, 0, 0.1);
+    color: #0f0f0fb0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+#qr-form button:hover{
+    background-color: rgba(73, 189, 6, 0.9);
+}
+
+#qr-code{
+    display: flex;
+    opacity: 0;
+    padding: 1rem 0;
+    margin: 0.2rem 0.1rem;
+    display: flex;
+    justify-content: center;
+    transition: 0.5s;
+}
+
+.container.active #qr-code{
+    opacity: 1;
+}
+
+img{
+    height: 15rem;
+}
+
